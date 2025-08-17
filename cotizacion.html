@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FRIOCOL | Refrigeración y A/C</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="banner-superior">
+  <img src="C:\Users\yeffe\OneDrive\Escritorio\Catolica del Norte\Semestre 4\Lenguajes de programacion para la web\Taller 1\Imagenes\Screenshot_2.jpg" alt="Logo FRIOCOL" class="logo">
+  <div class="texto-banner">
+    <h1>FRIOCOL</h1>
+    <p>Expertos en Refrigeración y Aire Acondicionado</p>
+  </div>
+</div>
+
+
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="tienda.html">Nuestra Tienda</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="cotizacion.html">Solicitud de Cotización</a>
+      <a href="disena_tu_cuento.html">Diseña tu cuento</a>
+    </nav>
+
+  </header>
+
+
+  <div class="wrapper">
+    <section class="formulario-cotizacion">
+      <h2>Solicitud de Cotización</h2>
+      <p style="text-align: center;">Por favor, completa el siguiente formulario para solicitar una cotización personalizada. Nos pondremos en contacto contigo lo antes posible.</p>
+
+      <form action="#" method="POST">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="telefono">Teléfono de contacto:</label>
+        <input type="tel" id="telefono" name="telefono" required>
+
+        <label for="tipo">Tipo de servicio o producto:</label>
+        <select id="tipo" name="tipo" required>
+          <option value="">Seleccione una opción</option>
+          <option value="aire-acondicionado">Aire Acondicionado</option>
+          <option value="nevera">Nevera</option>
+          <option value="mantenimiento">Mantenimiento</option>
+          <option value="reparacion">Reparación</option>
+          <option value="instalacion">Instalación</option>
+          <option value="otro">Otro</option>
+        </select>
+
+        <label for="mensaje">Detalles adicionales:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Ej: Cantidad de unidades, marcas, fechas disponibles, etc." required></textarea>
+
+        <button type="submit">Enviar Solicitud</button>
+      </form>
+    </section>
+  </div>
+
+
+  <footer>
+    <div class="footer-column">
+      <h4>Avisos legales</h4>
+      <p><a href="#">Política de cookies</a></p>
+      <p><a href="#">Política de datos</a></p>
+    </div>
+    <div class="footer-column">
+      <h4>Síguenos</h4>
+      <p><a href="#">Facebook</a></p>
+      <p><a href="#">Twitter</a></p>
+      <p><a href="#">Instagram</a></p>
+    </div>
+    <div class="footer-column">
+      <h4>Contáctenos</h4>
+      <p>CL 66 # 92-11 Medellín-Antioquia</p>
+      <p>Cel: (+57) 300 236 9585</p>
+      <p>WhatsApp: (+57) 315 218 9678</p>
+      <p>Tel: (604) 494 9957</p>
+    </div>
+    <div class="footer-column">
+      <h4>Ubicación</h4>
+      <iframe src="https://www.google.com/maps/embed?pb=..." width="300" height="200" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </footer>
+
+</body>
+</html>
